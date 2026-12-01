@@ -4,7 +4,7 @@ services:
     ports:
       - "8000:80"
   mountebank:
-    image: "bbyars/mountebank:2.9.5"
+    image: "bbyars/mountebank:2.10.0"
     ports:
       - "2525:2525"
       - "4545:4545"

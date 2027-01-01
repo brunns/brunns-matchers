@@ -50,6 +50,7 @@ url = [
 [tool.uv]
 exclude-newer = "7 days"
 exclude-newer-package = { certifi = false }
+override-dependencies = ["docutils>=0.23.1"]
 
 [project.urls]
 Homepage = "https://github.com/brunns/brunns-matchers/"
